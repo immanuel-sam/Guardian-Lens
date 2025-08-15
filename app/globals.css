@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-retro-background text-retro-foreground font-mono;
+    text-shadow: 0 0 2px rgba(0, 255, 0, 0.7), 0 0 5px rgba(0, 255, 0, 0.5);
+    -webkit-font-smoothing: none;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-retro-primary;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-black border-2 border-retro-border p-6;
+    box-shadow: 0 0 5px rgba(0, 255, 0, 0.2), inset 0 0 3px rgba(0, 0, 0, 0.5);
+  }
+
+  .btn-primary {
+    @apply bg-retro-primary text-retro-background font-mono py-2 px-4 border-2 border-retro-primary hover:bg-black hover:text-retro-primary transition-all duration-200 uppercase text-sm;
+  }
+
+  .btn-secondary {
+    @apply bg-transparent text-retro-secondary py-2 px-4 border-2 border-retro-secondary hover:bg-retro-secondary hover:text-black transition-all duration-200 uppercase text-sm;
+  }
+
+  .input-field {
+    @apply bg-black border-2 border-retro-border text-retro-green p-3 w-full focus:outline-none focus:border-retro-primary focus:ring-0;
+    caret-color: #00ff00;
+  }
+
+  .risk-badge {
+    @apply px-3 py-1 text-xs font-bold uppercase tracking-wider border-2 rounded-none;
+  }
+
+  .risk-low {
+    @apply bg-retro-green/10 text-retro-green border-retro-green;
+  }
+  .risk-medium {
+    @apply bg-retro-yellow/10 text-retro-yellow border-retro-yellow;
+  }
+  .risk-high {
+    @apply bg-retro-orange/10 text-retro-orange border-retro-orange;
+  }
+  .risk-critical {
+    @apply bg-retro-red/10 text-retro-red border-retro-red;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "network": "core-testnet",
+  "contract": "RiskRegistry",
+  "address": "0xa5b7a2ACc4394788d5F721BFa55fa1abcA9970ac",
+  "deployer": "0xA86b5Ef47bc51bB5f273AdAcb6CB5aBAb2e6e675",
+  "timestamp": "2025-08-15T09:10:59.771Z",
+  "chainId": 1114
+}
