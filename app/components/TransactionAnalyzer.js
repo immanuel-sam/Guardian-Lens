@@ -198,10 +198,12 @@ export function TransactionAnalyzer({
               {/* Advanced Analytics */}
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
                 <RiskFactorsChart riskFactors={analysisResult.riskFactors} />
-                <CommunityTrustScore 
-                  trustScore={analysisResult.communityTrust.score} 
-                  contractAddress={analysisResult.txData.contractAddress || analysisResult.txData.to}
-                />
+                {analysisResult.communityTrust && (
+                  <CommunityTrustScore 
+                    trustScore={analysisResult.communityTrust?.score} 
+                    contractAddress={analysisResult.txData?.contractAddress || analysisResult.txData?.to}
+                  />
+                )}
               </div>
 
               {/* Report Risk */}

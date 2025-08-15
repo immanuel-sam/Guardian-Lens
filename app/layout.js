@@ -5,7 +5,7 @@ import { Providers } from './providers'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata = {
-  title: 'Web3 Security Analyzer - Transaction Risk Assessment',
+  title: 'Mr.GL : Guardian Lens',
   description: 'Analyze blockchain transactions for security risks before signing. Built for Core Testnet.',
 }
 
