@@ -39,90 +39,6 @@ When a Web3 user is about to sign a blockchain transaction, our app will:
 - Core Testnet test tokens (for transactions)
 - WalletConnect Project ID (optional, for production)
 
-## 🚀 Quick Start
-
-### 1. Clone and Install
-
-```bash
-git clone <repository-url>
-cd web3-security-analyzer
-npm install
-```
-
-### 2. Environment Setup
-
-Copy the example environment file and configure your settings:
-
-```bash
-cp env.example .env.local
-```
-
-Edit `.env.local` with your configuration:
-
-```env
-# Core Testnet Configuration
-CORE_TESTNET_RPC_URL=https://rpc.test.btcs.network
-CORE_SCAN_API_KEY=your_core_scan_api_key_here
-
-# Wallet Configuration
-NEXT_PUBLIC_WALLETCONNECT_PROJECT_ID=your_walletconnect_project_id_here
-
-# Smart Contract Configuration (update after deployment)
-NEXT_PUBLIC_CONTRACT_ADDRESS=0x1234567890123456789012345678901234567890
-
-# AI Service Configuration (optional)
-NEXT_PUBLIC_OPENAI_API_KEY=your_openai_api_key_here
-
-# Deployment Configuration
-PRIVATE_KEY=your_private_key_for_deployment_here
-```
-
-### 3. Start Development Server
-
-```bash
-npm run dev
-```
-
-The app will be available at `http://localhost:3000`
-
-### 4. Connect to Core Testnet
-
-1. **Add Core Testnet to MetaMask**:
-   - Network Name: Core Testnet
-   - RPC URL: https://rpc.test.btcs.network
-   - Chain ID: 1115
-   - Currency Symbol: tCORE
-   - Block Explorer: https://scan.test.btcs.network
-
-2. **Get Test Tokens**: Visit the Core Testnet faucet to get test tokens
-
-## 🔧 Smart Contract Deployment
-
-### 1. Compile Contracts
-
-```bash
-npm run compile
-```
-
-### 2. Deploy to Core Testnet
-
-```bash
-npm run deploy
-```
-
-This will:
-- Deploy the `RiskRegistry` contract to Core Testnet
-- Verify the contract on Core Testnet Explorer
-- Save deployment information to `deployment.json`
-
-### 3. Update Environment Variables
-
-After deployment, update your `.env.local` with the deployed contract address:
-
-```env
-NEXT_PUBLIC_CONTRACT_ADDRESS=0x... # Your deployed contract address
-```
-
 ## 📱 Usage
 
 ### Transaction Analyzer
@@ -188,9 +104,9 @@ NEXT_PUBLIC_CONTRACT_ADDRESS=0x... # Your deployed contract address
 
 ## 🤖 AI Integration
 
-The app includes mock AI responses for transaction analysis. To integrate real AI:
+The app includes mock AI responses for transaction analysis. To integrate real AI,by:
 
-1. **OpenAI Integration**: Add your OpenAI API key to `.env.local`
+1. **OpenAI Integration**:By adding our API key
 2. **Update Service**: Modify `transactionService.js` to use real API calls
 3. **Custom Prompts**: Adjust the AI prompts for better transaction analysis
 
@@ -204,49 +120,9 @@ async generateExplanation(txData) {
 }
 ```
 
-## 🚀 Deployment
 
-### Vercel Deployment
 
-1. **Push to GitHub**: Push your code to a GitHub repository
-2. **Connect to Vercel**: Import the repository in Vercel
-3. **Set Environment Variables**: Add all environment variables in Vercel dashboard
-4. **Deploy**: Vercel will automatically deploy your app
 
-### Netlify Deployment
-
-1. **Push to GitHub**: Push your code to a GitHub repository
-2. **Connect to Netlify**: Import the repository in Netlify
-3. **Set Environment Variables**: Add all environment variables in Netlify dashboard
-4. **Deploy**: Netlify will automatically deploy your app
-
-### Build for Production
-
-```bash
-npm run build
-npm start
-```
-
-## 🔒 Security Considerations
-
-- **Private Keys**: Never commit private keys or sensitive data
-- **Environment Variables**: Use environment variables for all sensitive configuration
-- **Input Validation**: All user inputs are validated before processing
-- **Error Handling**: Comprehensive error handling throughout the application
-- **HTTPS**: Always use HTTPS in production
-
-## 🧪 Testing
-
-### Run Tests
-
-```bash
-npm test
-```
-
-### Test Smart Contract
-
-```bash
-npx hardhat test
 ```
 
 ## 🤝 Contributing
