@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Web3 Security Analyzer
 
 A decentralized application (dApp) for analyzing blockchain transaction security risks before signing. Built for Core Testnet with AI-powered transaction analysis and community-driven risk reporting.
@@ -26,7 +26,7 @@ When a Web3 user is about to sign a blockchain transaction, our app will:
 
 - **Frontend**: Next.js 14 with App Router
 - **Web3**: RainbowKit + Wagmi for wallet integration
-- **Blockchain**: Core Testnet (Chain ID: 1115)
+- **Blockchain**: Core Testnet (Chain ID: 1114)
 - **Smart Contracts**: Solidity with Hardhat
 - **Styling**: TailwindCSS
 - **AI Integration**: OpenAI API (mock implementation ready)
