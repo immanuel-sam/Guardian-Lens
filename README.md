@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Web3 Security Analyzer
 
 A decentralized application (dApp) for analyzing blockchain transaction security risks before signing. Built for Core Testnet with AI-powered transaction analysis and community-driven risk reporting.
@@ -289,3 +290,7 @@ For issues and questions:
 ---
 
 **Note**: This is a demonstration app with mock implementations. For production use, replace mock services with real API integrations and deploy proper smart contracts.
+=======
+# Guardian-Lens
+Guardian Lens is a real-time Web3 security platform that uses AI and on-chain monitoring to analyze transactions. It provides instant alerts on phishing and malicious contracts, empowering users to transact safely and with full control.
+>>>>>>> 39d419b53891108d052e2aa9694abb5ed63a5e38
